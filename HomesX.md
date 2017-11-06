@@ -1,3 +1,0 @@
-# HomesX Installation
-
-***
