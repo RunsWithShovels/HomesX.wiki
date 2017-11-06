@@ -8,12 +8,5 @@ The files are used to store the players information such as: their uuid, last kn
 
 Below are the current files:
 
-Config.yml
+[Config.yml](https://github.com/RunsWithShovels/HomesX/blob/master/config.yml)
 
-`cooldowns:`
-  `home: 30`
-  `sethome: 30`
-
-`teleport-delay: 3`
-
-`check-updates: 'true'`
