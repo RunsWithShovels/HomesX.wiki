@@ -1,4 +1,4 @@
-## HomesX Wiki
+# HomesX Wiki
 
 ***
 
