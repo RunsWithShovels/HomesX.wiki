@@ -1,6 +1,6 @@
 The basic commands for HomesX are as follows:
 * **[/home](#home-command)**
-* **/sethome**
+* **[/sethome](#sethome-command)**
 * **/delhome**
 * **/homelist**
 * **/hxreload**
@@ -24,4 +24,6 @@ The permission to use this is **hx.home.multiple**
 The third form of the command is: **/home -o PLAYER HOMENAME** \
 This format is used for players that have access to teleport to other players homesets.\
 Access to this command format should be restrict to staff only. It has no cooldown timer, or teleport delay timer attached to it.\
-The permission to use this is **hx.home.other** 
+The permission to use this is **hx.home.other**
+
+### Sethome Command
