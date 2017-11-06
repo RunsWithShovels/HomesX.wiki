@@ -4,3 +4,5 @@ The basic commands for HomesX are as follows:
 * **/delhome**
 * **/homelist**
 * **/hxreload**
+
+**Home Command:**
