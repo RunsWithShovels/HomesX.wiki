@@ -10,13 +10,10 @@ Below are the current files:
 
 Config.yml
 
-> ##  HomesX v1.0.0 by
-> ##  RunsWithShovels
-> ##  All times are in seconds
-> cooldowns:
->   home: 30
->   sethome: 30
+`cooldowns:`
+  `home: 30`
+  `sethome: 30`
 
-> teleport-delay: 3
+`teleport-delay: 3`
 
-> check-updates: 'true'
+`check-updates: 'true'`
