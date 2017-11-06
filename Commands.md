@@ -11,20 +11,20 @@ The basic commands for HomesX are as follows:
 ### Home Command
 There are three different variations in the format of the home command.
 
-The first is the basic usage form: **/home** \
-* This format is used for players that only have access to set and have one homeset.\
-* This format is affected by the home-cooldown timer.\
+The first is the basic usage form: **/home**
+* This format is used for players that only have access to set and have one homeset.
+* This format is affected by the home-cooldown timer.
 * The permission to use this is **hx.home**
 
-The second form of the command is: **/home HOMENAME** \
-This format is used for players that have access to set and have multiple homesets.\
-This format is affected by the home-cooldown timer.\
-The permission to use this is **hx.home.multiple**
+The second form of the command is: **/home HOMENAME** 
+* This format is used for players that have access to set and have multiple homesets.
+* This format is affected by the home-cooldown timer.
+* The permission to use this is **hx.home.multiple**
 
-The third form of the command is: **/home -o PLAYER HOMENAME** \
-This format is used for players that have access to teleport to other players homesets.\
-Access to this command format should be restrict to staff only. It has no cooldown timer, or teleport delay timer attached to it.\
-The permission to use this is **hx.home.other**
+The third form of the command is: **/home -o PLAYER HOMENAME** 
+* This format is used for players that have access to teleport to other players homesets.
+* Access to this command format should be restrict to staff only. It has no cooldown timer, or teleport delay timer attached to it.
+* The permission to use this is **hx.home.other**
 
 ***
 
