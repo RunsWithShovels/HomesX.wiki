@@ -1,4 +1,5 @@
 ## HomesX
 * [Home](https://github.com/RunsWithShovels/HomesX/wiki)
 ### Setup
-* Installation
+* [Installation](https://github.com/RunsWithShovels/HomesX/wiki/Installation)
+* 
