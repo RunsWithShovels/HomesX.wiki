@@ -19,26 +19,26 @@ All permissions for HomesX are as follows:
     Permission to set multiple homes.\
     Players also need the permission: **hx.sethome.multiple.#** (replacing the number with the amount of allowed homes)
 
-  hx.sethome.other:
-    description: Permission to sethomes for other online players.
+* **hx.sethome.other**\
+    Permission to sethomes for other online players.
 
-  hx.delhome:
-    description: Permission to use /delhome.
+* **hx.delhome**\
+    Permission to use /delhome.
 
-  hx.delhome.other:
-    description: Permission to delete other's homes.
+* **hx.delhome.other**\
+    Permission to delete other's homes.
 
-  hx.homecd.bypass:
-    description: Permission to bypass home command cooldown.
+* **hx.homelist**\
+    Permission to view players own homelist.
 
-  hx.sethomecd.bypass:
-    description: Permission to bypass sethome command cooldown.
+* **hx.homelist.other**\
+    Permission to view other players homelist.
 
-  hx.reload:
-    description: Permission to reload config and message files.
+* **hx.homecd.bypass**\
+    Permission to bypass home command cooldown.
 
-  hx.homelist:
-    description: Permission to view players own homelist.
+* **hx.sethomecd.bypass**\
+    Permission to bypass sethome command cooldown.
 
-  hx.homelist.other:
-    description: Permission to view other players homelist.
+* **hx.reload**\
+    Permission to reload config and message files.
