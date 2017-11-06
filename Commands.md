@@ -26,4 +26,24 @@ This format is used for players that have access to teleport to other players ho
 Access to this command format should be restrict to staff only. It has no cooldown timer, or teleport delay timer attached to it.\
 The permission to use this is **hx.home.other**
 
+***
+
 ### Sethome Command
+There are three different variations in the format of the sethome command.
+
+The first is the basic usage form: **/sethome** \
+This format is used for players that only have access to set and have one homeset.\
+This format is affected by the sethome-cooldown timer.\
+The permission to use this is **hx.sethome**
+
+The second form of the command is: **/sethome HOMENAME** \
+This format is used for players that have access to set and have multiple homesets.\
+This format is affected by the sethome-cooldown timer.\
+The permission to use this is **hx.sethome.multiple**\
+In addition the the above permission the player must have a custom permission to set the allowable amount of homesets they can have.\
+This is done by the following: If you want the player to have 5 homesets you would give them the permission hx.sethome.multiple.5
+
+The third form of the command is: **/home -o PLAYER HOMENAME** \
+This format is used for players that have access to teleport to other players homesets.\
+Access to this command format should be restrict to staff only. It has no cooldown timer, or teleport delay timer attached to it.\
+The permission to use this is **hx.home.other**
