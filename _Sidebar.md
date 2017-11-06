@@ -5,3 +5,4 @@
 * [Generated Files](https://github.com/RunsWithShovels/HomesX/wiki/Generated-Files)
 ### Usage
 * [Commands](https://github.com/RunsWithShovels/HomesX/wiki/Commands)
+* [Permissions](https://github.com/RunsWithShovels/HomesX/wiki/Permissions)
