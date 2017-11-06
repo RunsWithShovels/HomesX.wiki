@@ -3,7 +3,7 @@ The basic commands for HomesX are as follows:
 * **[/sethome](#sethome-command)**
 * **[/delhome](#delhome-command)**
 * **[/homelist](#homelist-command)**
-* **/hxreload**
+* **[/hxreload](#hxreload-command)**
 
 ***
 
@@ -81,4 +81,12 @@ The second is the basic usage form: **/homelist PLAYER**
 * This command displays as list of the target player's homes.
 * This format is used by all players regardless of single or multiple homeset permissions.
 * This command is not affected by a cooldown timer.
-* The permission to use this is **hx.homelist**
+* The permission to use this is **hx.homelist.other**
+
+***
+
+### Hxreload Command
+
+The usage of this command is: **/hxreload**
+* This command reloads the config.yml and messages.yml file.
+* The permission to use this is **hx.reload**
