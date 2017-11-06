@@ -9,4 +9,5 @@
 
 ***
 ### Requirements
-HomesX does not have any dependencies. The only requirement is the your server is runnning **Java 8**.
+HomesX does not have any dependencies. 
+The only requirement is the your server is runnning **Java 8**.
