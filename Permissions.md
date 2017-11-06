@@ -9,15 +9,15 @@ All permissions for HomesX are as follows:
 * **hx.home.other**\
     Permission to teleport to other's homes.
 
-* **hx.home.nodelay**
+* **hx.home.nodelay**\
     Permission to have no delay when teleporting.
 
-* **hx.sethome**
+* **hx.sethome**\
     Permission to use /sethome.
 
-* **hx.sethome.multiple**
+* **hx.sethome.multiple**\
     Permission to set multiple homes.\
-    Players also need the permission: hx.sethome.multiple.# (replacing the number with the amount of allowed homes)
+    Players also need the permission: **hx.sethome.multiple.#** (replacing the number with the amount of allowed homes)
 
   hx.sethome.other:
     description: Permission to sethomes for other online players.
