@@ -9,3 +9,7 @@ The basic commands for HomesX are as follows:
 
 
 ### Home Command
+There are three different variations in the format of the home command.
+
+The first is the basic usage form: **/home** \
+This format is used for players that only have access to set one homeset.
