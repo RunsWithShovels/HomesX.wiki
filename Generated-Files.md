@@ -9,10 +9,8 @@ The files are used to store the players information such as: their uuid, last kn
 Below are the current files:
 
 Config.yml
-`##  HomesX v1.0.0 by
-##  RunsWithShovels
-##  All times are in seconds
-cooldowns:
+
+'cooldowns:
   home: 30
   sethome: 30
 
