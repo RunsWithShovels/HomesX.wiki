@@ -1,5 +1,5 @@
 The basic commands for HomesX are as follows:
-* **[[/home|Home-Command]]**
+* **[/home](https://github.com/RunsWithShovels/HomesX/wiki/Commands#home-command)**
 * **/sethome**
 * **/delhome**
 * **/homelist**
