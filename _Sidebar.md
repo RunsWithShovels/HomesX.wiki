@@ -1,2 +1,2 @@
 ### HomesX
-* Home
+* [Home](https://github.com/RunsWithShovels/HomesX/wiki)
