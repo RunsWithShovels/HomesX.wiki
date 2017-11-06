@@ -5,8 +5,11 @@
 Welcome to the HomesX wiki! Here you will find the complete documentation for the plugin
 
 HomesX is a player homes plugin for Bukkit based Minecraft servers.\
-It has command usage cooldowns built in to keep players from spamming teleports or setting homes.\
-It also has teleport delay built in. Both of which can be customized in the config.yml.
+
+**Features:**
+* Command usage cooldowns (can be changed in config.yml)
+* Teleport delay (can be changed in config.yml)
+* All commands and abilities are permission based
 
 
 It is best to start in the Installation section, and work your way through.
