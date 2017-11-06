@@ -2,4 +2,4 @@
 * [Home](https://github.com/RunsWithShovels/HomesX/wiki)
 ### Setup
 * [Installation](https://github.com/RunsWithShovels/HomesX/wiki/Installation)
-* 
+* [Generated Files](https://github.com/RunsWithShovels/HomesX/wiki/Generated-Files)
